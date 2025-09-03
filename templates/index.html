@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIGYM - 日本を生成AI強国に</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- ナビゲーションバー -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>AIGYM</h1>
+                <span class="tagline">日本を生成AI強国に</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">ホーム</a></li>
+                <li><a href="#about">AIGYMとは</a></li>
+                <li><a href="#services">サービス</a></li>
+                <li><a href="#mission">ミッション</a></li>
+                <li><a href="#contact">お問い合わせ</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ヒーローセクション -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title">AIの力で<br>日本の未来を創造する</h2>
+            <p class="hero-subtitle">最先端の生成AI技術で、日本のビジネスと社会をトランスフォーム</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">今すぐ始める</button>
+                <button class="btn btn-secondary">詳しく見る</button>
+            </div>
+        </div>
+        <div class="ai-animation">
+            <div class="neural-network"></div>
+        </div>
+    </section>
+
+    <!-- AIGYMとは -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">AIGYMとは</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="icon">🧠</div>
+                    <h3>最先端技術</h3>
+                    <p>世界最高水準の生成AI技術を日本企業に提供。GPT、DALL-E、Stable Diffusionなど最新のAIモデルを活用</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon">🎯</div>
+                    <h3>日本特化</h3>
+                    <p>日本語に完全対応し、日本の文化・ビジネス慣習を理解したAIソリューション</p>
+                </div>
+                <div class="about-card">
+                    <div class="icon">🚀</div>
+                    <h3>即実装可能</h3>
+                    <p>導入から運用まで完全サポート。専門知識不要で誰でもAIを活用可能</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- サービス -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">提供サービス</h2>
+            <div class="services-list">
+                <div class="service-item">
+                    <h3>AI開発プラットフォーム</h3>
+                    <p>ノーコードでAIアプリケーションを開発できるクラウドプラットフォーム</p>
+                    <ul>
+                        <li>チャットボット構築</li>
+                        <li>画像生成AI</li>
+                        <li>文書要約・翻訳</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+                    <h3>AIトレーニングプログラム</h3>
+                    <p>エンジニアから経営者まで、レベルに応じたAI教育プログラム</p>
+                    <ul>
+                        <li>オンライン講座</li>
+                        <li>ハンズオンワークショップ</li>
+                        <li>企業研修</li>
+                    </ul>
+                </div>
+                <div class="service-item">
+                    <h3>AIコンサルティング</h3>
+                    <p>貴社のビジネスに最適なAI活用戦略を提案</p>
+                    <ul>
+                        <li>業務効率化診断</li>
+                        <li>AI導入計画策定</li>
+                        <li>ROI分析</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ミッション -->
+    <section id="mission" class="mission">
+        <div class="container">
+            <h2 class="section-title">私たちのミッション</h2>
+            <div class="mission-content">
+                <div class="mission-text">
+                    <h3>日本を世界一のAI先進国へ</h3>
+                    <p>AIGYMは、日本の全ての企業と個人が最先端のAI技術を活用できる環境を創造します。</p>
+                    <p>言語の壁、技術の壁、コストの壁を取り除き、誰もがAIの恩恵を受けられる社会を実現します。</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number">10,000+</span>
+                            <span class="stat-label">導入企業</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50,000+</span>
+                            <span class="stat-label">AIプロジェクト</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">95%</span>
+                            <span class="stat-label">満足度</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- お問い合わせ -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">お問い合わせ</h2>
+            <div class="contact-content">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="お名前" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="メールアドレス" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="company" name="company" placeholder="会社名">
+                    </div>
+                    <div class="form-group">
+                        <select id="inquiry-type" name="inquiry_type">
+                            <option value="">お問い合わせ種別を選択</option>
+                            <option value="service">サービスについて</option>
+                            <option value="training">トレーニングについて</option>
+                            <option value="consulting">コンサルティングについて</option>
+                            <option value="other">その他</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="お問い合わせ内容" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">送信する</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>AIGYM</h3>
+                    <p>日本を生成AI強国に</p>
+                </div>
+                <div class="footer-links">
+                    <h4>リンク</h4>
+                    <ul>
+                        <li><a href="#">会社概要</a></li>
+                        <li><a href="#">プライバシーポリシー</a></li>
+                        <li><a href="#">利用規約</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>フォローする</h4>
+                    <div class="social-links">
+                        <a href="#">Twitter</a>
+                        <a href="#">LinkedIn</a>
+                        <a href="#">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AIGYM. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
